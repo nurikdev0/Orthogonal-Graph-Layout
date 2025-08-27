@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="controls">
+            <button id="randomizeBtn">Randomize Layout</button>
+            <button id="autoLayoutBtn">Auto Layout</button>
+        </div>
+
+        <div class="graph-container">
+            <div class="loading" id="loadingIndicator">
+                <h3>Organizing Layout...</h3>
+                <p>Please wait while we arrange your nodes and edges</p>
+            </div>
+            <div class="graph-area" id="graphArea">
+                <!-- Nodes, edges, and groups will be generated here -->
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-value">120</div>
+                <div class="stat-label">Nodes</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">180</div>
+                <div class="stat-label">Edges</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value">4</div>
+                <div class="stat-label">Groups</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="bendsCount">0</div>
+                <div class="stat-label">Bends</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="portCount">0</div>
+                <div class="stat-label">Ports Used</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
